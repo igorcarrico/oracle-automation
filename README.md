@@ -1,4 +1,4 @@
-# 🤖 Oracle Automation — Selenium + Python - *Projeto construído por IA*
+# 🤖 Oracle Automation — Selenium + Python - *Projeto construído com base em IA*
 
 Automação de processos no Oracle Cloud (ERP) utilizando Python e Selenium, desenvolvida para eliminar execução manual de tarefas repetitivas e permitir que o operador realize outras atividades enquanto o processo é executado em segundo plano.
 
